@@ -4,9 +4,9 @@ An agent skill for the moment a second attempt starts to look like the first. Gi
 
 ![Fletcher saying “Not quite my tempo” in Whiplash](assets/not-quite-my-tempo.gif)
 
-![Fletcher urging the drummer to play faster](assets/faster-faster.gif)
+![Andrew pushing to keep up at the drum kit as Fletcher counts faster](assets/andrew-double-time.gif)
 
-*Whiplash* (2014). GIFs via Tenor · [Not quite my tempo](https://tenor.com/view/whiplash-not-my-tempo-jk-simmons-gif-9593874262333532084) · [Faster! Faster!](https://tenor.com/view/faster-whiplash-gif-16685749115597058618).
+*Whiplash* (2014). [Not quite my tempo on Tenor](https://tenor.com/view/whiplash-not-my-tempo-jk-simmons-gif-9593874262333532084) · [Double-time swing scene on Clip.Cafe](https://clip.cafe/whiplash-2014/double-time-swing/).
 
 ## Install
 
